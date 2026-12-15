@@ -23,8 +23,10 @@ spec:
         component: catalogue
     spec:
       containers:
-        - name: catalogue
-          image: "{{ .Values.deployment.image }}:{{ .Values.deployment.imageversion }}"
+    - name: catalogue
+      image: "{{ .Values.deployment.imageName }}:{{ .Values.deployment.imageVersion }}"
+      ports:
+      - containerPort: 8080
           imagePullPolicy: Always
           resources:
             requests:
