@@ -8,12 +8,12 @@ metadata:
     tier: backend
     component: catalogue
 spec:
+  type: ClusterIP
   selector:
-    # labels are used as selectors
     project: roboshop
     tier: backend
     component: catalogue
   ports:
-  - protocol: TCP
-    port: 8080 # servie port
-    targetPort: 8080 # container port
+    - protocol: TCP
+      port: 8080
+      targetPort: 8080
